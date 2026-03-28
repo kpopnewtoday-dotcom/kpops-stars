@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>K-EXPRESS : 네이버 뉴스</title>
+    <style>
+        /* Reset & Base */
+        * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; background: #fff; color: #111; line-height: 1.6; word-break: break-all; }
+        
+        /* Header chuẩn Naver Mobile */
+        header { border-bottom: 1px solid #f2f2f2; padding: 15px; position: sticky; top: 0; background: #fff; z-index: 1000; display: flex; align-items: center; justify-content: space-between; }
+        .logo { font-size: 19px; font-weight: 900; color: #000; text-decoration: none; letter-spacing: -1px; }
+        .nav-icons { display: flex; gap: 15px; font-size: 14px; font-weight: 700; color: #666; }
+
+        .container { width: 100%; max-width: 600px; margin: 0 auto; padding-bottom: 50px; }
+
+        /* Article Header */
+        .article-head { padding: 20px 16px; }
+        .cate { font-size: 12px; color: #00c73c; font-weight: 800; margin-bottom: 10px; }
+        h1 { font-size: 23px; font-weight: 800; line-height: 1.4; margin-bottom: 15px; letter-spacing: -0.5px; }
+        
+        .meta-info { display: flex; justify-content: space-between; align-items: center; font-size: 13px; color: #666; padding-bottom: 15px; border-bottom: 1px solid #f2f2f2; }
+        .author b { color: #222; font-size: 14px; }
+        .time { font-size: 12px; color: #999; margin-top: 2px; }
+
+        /* Content */
+        .main-img { width: 100%; display: block; margin: 20px 0; }
+        .img-cap { padding: 0 16px; font-size: 12px; color: #888; text-align: center; margin-top: -10px; margin-bottom: 25px; line-height: 1.4; }
+        .content-text { padding: 0 16px; font-size: 16px; color: #333; text-align: justify; margin-bottom: 40px; }
+
+        /* Real-feel Side News */
+        .ranking-box { margin: 0 16px 30px; border: 1px solid #eee; border-radius: 8px; padding: 15px; background: #fafafa; }
+        .rank-title { font-size: 14px; font-weight: 800; margin-bottom: 12px; color: #000; border-bottom: 1px solid #ddd; padding-bottom: 5px; }
+        .rank-item { font-size: 13px; font-weight: 600; margin-bottom: 8px; display: block; text-decoration: none; color: #444; }
+        .rank-item span { color: #00c73c; margin-right: 8px; font-weight: 900; }
+
+        /* Comments Section (The Most Important) */
+        .cmt-area { background: #f9fafb; padding: 25px 16px; border-top: 1px solid #eee; }
+        .cmt-count { font-size: 17px; font-weight: 800; margin-bottom: 15px; }
+        .cmt-input { background: #fff; border: 1px solid #e2e2e2; border-radius: 6px; padding: 12px; margin-bottom: 20px; position: relative; }
+        textarea { width: 100%; height: 40px; border: none; resize: none; outline: none; font-size: 14px; }
+        .post-btn { background: #000; color: #fff; border: none; padding: 6px 15px; font-size: 12px; font-weight: 700; border-radius: 3px; float: right; margin-top: 5px; }
+
+        .cmt-list { clear: both; margin-top: 20px; }
+        .cmt-item { padding: 15px 0; border-bottom: 1px solid #eee; }
+        .cmt-item:last-child { border-bottom: none; }
+        .u-id { font-weight: 800; font-size: 13px; margin-bottom: 5px; display: flex; justify-content: space-between; }
+        .u-time { color: #aaa; font-size: 11px; font-weight: 400; }
+        .u-msg { font-size: 14px; color: #222; margin-bottom: 10px; line-height: 1.5; }
+        
+        .u-actions { display: flex; gap: 12px; }
+        .v-box { margin-left: auto; display: flex; gap: 6px; }
+        .v-btn { border: 1px solid #ddd; background: #fff; padding: 2px 8px; font-size: 11px; border-radius: 12px; cursor: pointer; color: #666; }
+        .v-btn b { color: #ff4444; }
+
+        footer { text-align: center; padding: 30px; font-size: 11px; color: #bbb; border-top: 1px solid #eee; background: #fff; }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="#" class="logo">K-EXPRESS</a>
+    <div class="nav-icons"><span>뉴스</span><span>랭킹</span><span>연예</span></div>
+</header>
+
+<div class="container">
+    <div class="article-head">
+        <div class="cate">연예 > 가요</div>
+        <h1>[단독] Hael 엔터, 베일에 싸인 5세대 걸그룹 'LOPXEEVER' 컨셉 유출... 가요계 술렁</h1>
+        <div class="meta-info">
+            <div class="author"><b>최지호 기자</b><br><span class="time">입력 2026.03.29 01:20</span></div>
+            <div style="text-align:right; font-size:11px; color:#999">조회 24,105<br>추천 112</div>
+        </div>
+    </div>
+
+    <img src="HAEL ENTERTAINMENT.jpeg" class="main-img" alt="Concept Art">
+    <div class="img-cap">▲ SNS를 통해 유출된 Hael 엔터 신인 LOPXEEVER의 컨셉 프리뷰 ⓒ Hael Ent</div>
+
+    <div class="content-text">
+        Hael 엔터테인먼트가 수년간의 공백을 깨고 야심 차게 준비한 5세대 걸그룹 'LOPXEEVER(롭시버)'의 데뷔가 임박했다는 소식이다. 
+
+        최근 각종 커뮤니티를 통해 유출된 LOPXEEVER의 컨셉 아트는 기존 5세대 그룹들과는 확연히 차별화된 아방가르드하고 실험적인 무드를 담고 있어 큰 화제를 모으고 있다.
+    </div>
+
+    <div class="ranking-box">
+        <div class="rank-title">많이 본 뉴스</div>
+        <a href="#" class="rank-item"><span>1</span> LOPXEEVER, 독보적 비주얼 예고</a>
+        <a href="#" class="rank-item"><span>2</span> Hael 엔터, 주가 급등... 신인 효과?</a>
+        <a href="#" class="rank-item"><span>3</span> 5세대 걸그룹 전쟁 본격화</a>
+    </div>
+
+    <div class="cmt-area">
+        <div class="cmt-count">댓글 <span>3</span></div>
+        <div class="cmt-input">
+            <textarea placeholder="댓글을 입력해 주세요."></textarea>
+            <div style="height:30px"><button class="post-btn" onclick="addC()">등록</button></div>
+        </div>
+
+        <div id="cmtList" class="cmt-list">
+            <div class="cmt-item">
+                <div class="u-id">kpop_star*** <span class="u-time live-t" data-m="3">3분 전</span></div>
+                <div class="u-msg">드디어 나오네.. 컨셉 진짜 미쳤다. Hael 이번에 제대로인 듯.</div>
+                <div class="u-actions">
+                    <div class="v-box">
+                        <button class="v-btn" onclick="vt(this)">👍 <b>45</b></button>
+                        <button class="v-btn" onclick="vt(this)">👎 0</button>
+                    </div>
+                </div>
+            </div>
+            <div class="cmt-item">
+                <div class="u-id">music*** <span class="u-time live-t" data-m="15">15분 전</span></div>
+                <div class="u-msg">LOPXEEVER 이름부터 힙하다. 아방가르드 컨셉 기대됨!</div>
+                <div class="u-actions">
+                    <div class="v-box">
+                        <button class="v-btn" onclick="vt(this)">👍 <b>28</b></button>
+                        <button class="v-btn" onclick="vt(this)">👎 1</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>Copyright ⓒ K-EXPRESS. All rights reserved.</footer>
+
+<script>
+    // Cập nhật thời gian động cho comment (máy bà mấy giờ nó sẽ tính lùi bấy nhiêu phút)
+    function updateT() {
+        document.querySelectorAll('.live-t').forEach(el => {
+            const m = parseInt(el.getAttribute('data-m'));
+            el.innerText = m === 0 ? "방금 전" : `${m}분 전`;
+        });
+    }
+
+    function vt(btn) {
+        let b = btn.querySelector('b');
+        if(b) b.innerText = parseInt(b.innerText) + 1;
+        btn.onclick = null;
+        btn.style.opacity = "0.5";
+    }
+
+    function addC() {
+        const t = document.querySelector('textarea');
+        if(!t.value.trim()) return;
+        const html = `
+            <div class="cmt-item">
+                <div class="u-id">guest_user <span class="u-time">방금 전</span></div>
+                <div class="u-msg">${t.value}</div>
+                <div class="u-actions"><div class="v-box"><button class="v-btn" onclick="vt(this)">👍 <b>0</b></button> <button class="v-btn" onclick="vt(this)">👎 0</button></div></div>
+            </div>`;
+        document.getElementById('cmtList').insertAdjacentHTML('afterbegin', html);
+        t.value = "";
+    }
+
+    window.onload = updateT;
+</script>
+</body>
+</html>
